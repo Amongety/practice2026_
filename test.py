@@ -717,7 +717,7 @@ def simThreadFunc():
         best_pose = ppf_debug(
             depth_picture=depth_meters,
             # model_path: путь к CAD-модели детали (.ply). Заменить под свою деталь.
-            model_path=r"C:\Users\alesh\Downloads\GehaeusePLY.ply",
+            model_path=str(Path(__file__).parent / "texture" / "gearbox" / "GehaeusePLY.ply"),
             resolution=resolution,
             fov_rad=fov_rad,
             is_orthographic=is_orthographic,
